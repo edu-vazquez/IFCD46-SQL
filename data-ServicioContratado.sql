@@ -1,0 +1,120 @@
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (8,274,91),
+  (1,235,95),
+  (8,263,76),
+  (2,232,23),
+  (6,290,79),
+  (6,307,79),
+  (9,232,78),
+  (1,230,93),
+  (4,237,56),
+  (5,283,63);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (3,215,68),
+  (2,302,12),
+  (5,303,67),
+  (10,263,62),
+  (8,217,44),
+  (9,222,24),
+  (5,289,11),
+  (3,230,9),
+  (1,252,57),
+  (9,242,97);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (10,262,16),
+  (3,252,85),
+  (5,245,87),
+  (5,247,80),
+  (4,293,81),
+  (10,297,28),
+  (5,276,41),
+  (4,280,36),
+  (5,243,13),
+  (9,229,37);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (4,232,79),
+  (11,227,31),
+  (11,236,24),
+  (9,310,3),
+  (5,266,95),
+  (4,234,98),
+  (7,293,71),
+  (2,245,11),
+  (3,295,42),
+  (5,256,33);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (5,223,95),
+  (7,283,3),
+  (9,216,55),
+  (9,287,72),
+  (1,278,9),
+  (6,218,62),
+  (10,226,23),
+  (4,220,76),
+  (10,214,71),
+  (6,277,18);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (11,235,84),
+  (10,283,43),
+  (5,225,35),
+  (9,252,58),
+  (4,305,68),
+  (1,250,34),
+  (8,256,70),
+  (5,257,9),
+  (7,222,35),
+  (6,230,78);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (9,259,73),
+  (4,308,1),
+  (7,310,29),
+  (8,292,98),
+  (11,229,47),
+  (3,241,60),
+  (11,311,69),
+  (9,298,88),
+  (10,230,42),
+  (9,274,47);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (6,304,70),
+  (10,278,12),
+  (11,284,10),
+  (4,264,56),
+  (8,244,69),
+  (5,231,8),
+  (4,277,51),
+  (3,249,54),
+  (7,262,68),
+  (1,261,21);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (10,227,78),
+  (10,284,50),
+  (6,251,44),
+  (9,295,62),
+  (10,303,96),
+  (1,270,94),
+  (6,277,50),
+  (7,290,73),
+  (4,213,84),
+  (5,251,85);
+INSERT INTO [ServicioContratado] (Cantidad,FKIdCliente,FKIdServicioDisponible)
+VALUES
+  (2,273,52),
+  (1,258,80),
+  (11,218,9),
+  (2,300,62),
+  (10,286,42),
+  (5,260,70),
+  (5,220,29),
+  (8,290,60),
+  (6,226,10),
+  (2,306,24);
